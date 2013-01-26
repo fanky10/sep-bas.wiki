@@ -68,10 +68,13 @@ git --version si todo esta configurado correctamente.
 
 a- Configurar JDK en Eclipse:
 ir a: "Windows -> Preferences -> Java -> Installed JREs" hacer click en "Add". Click Finish para que la agregue a la lista. Luego seleccionar la que hemos agregado y al final darle click a OK.
+
 b- Configurar Maven en Eclipse: 
 ir a: "Windows -> Preferences -> Java -> Build Path -> Classpath Variables" agregar M2_REPO apuntando a tu repositorio. (Ej: C:\Documents And Settings\Oscar\.m2\repository)
+
 c- Configurar Tomcat en Eclipse:
 ir a: "Windows -> Preferences -> Server -> Runtime Environments" darle click a "Add", abrir arbol en "Apache" y seleccionar "Apache Tomcat v7.0". Click "Next". Click "Browse" y seleccionar el directorio de instalacion de Tomcat. En donde dice JRE seleccionar la JDK que has acabado de instalar. Click "Finish"
+
 d- Configurar el servidor web.
 Abajo en el medio en el monton de tabs, seleccionar "Servers", darle click derecho "New->Server". Seleccionar "Apache -> Tomcat v7.0 Server". Click "Finish" para crear el servidor. Darle doble click al servidor creado, expandir "Timeouts" e incrementar el tiempo de Start a 6000 seconds para permitir a la aplicacion mas tiempo para iniciar. Expandir ports para cambiarlos por si hay otro servidor corriendo sobre los mismos, recomiendo 8080. Salvar la configuracion.
 
