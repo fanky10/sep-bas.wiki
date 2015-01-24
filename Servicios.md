@@ -29,7 +29,7 @@ content:{
 ## Eventos
 Las url de eventos:
 
-**evt-url:** /api/secure/evento
+**evt-url:** /secure/api/evento
 
 ### Lanzamiento
 _Url:_ 
