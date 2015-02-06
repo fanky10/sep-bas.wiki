@@ -15,17 +15,17 @@ _Method:_
 GET
 
 _ResponseBody:_
-{
-code:0, 
-content:{
-"jugadoresLocalesDisponibles" :[{jugadorObject}],
-"jugadoresVisitantesDisponibles" :[{jugadorObject}],
-"cuartoNumero":<Integer>,
-"partido":{partidoObject},
-"jugadoresLocalesSeleccionados" :[{jugadorObject}],
-"jugadoresVisitantesSeleccionados" :[{jugadorObject}]
-}
-
+	{
+		code:0, 
+		content:{
+			"jugadoresLocalesDisponibles" :[{jugadorObject}],
+			"jugadoresVisitantesDisponibles" :[{jugadorObject}],
+			"cuartoNumero":<Integer>,
+			"partido":{partidoObject},
+			"jugadoresLocalesSeleccionados" :[{jugadorObject}],
+			"jugadoresVisitantesSeleccionados" :[{jugadorObject}]
+		}
+	}
 ## Eventos
 Las url de eventos:
 
