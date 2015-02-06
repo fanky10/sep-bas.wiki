@@ -15,51 +15,134 @@ _Method:_
 GET
 
 _ResponseBody:_
-	{
-		code:0, 
-		content:{
-			"jugadoresLocalesDisponibles" :[{jugadorObject}],
-			"jugadoresVisitantesDisponibles" :[{jugadorObject}],
-			"cuartoNumero":<Integer>,
-			"partido":{partidoObject},
-			"jugadoresLocalesSeleccionados" :[{jugadorObject}],
-			"jugadoresVisitantesSeleccionados" :[{jugadorObject}]
-		}
+```json
+{
+	code:0, 
+	content:{
+		"jugadoresLocalesDisponibles" :[{jugadorObject}],
+		"jugadoresVisitantesDisponibles" :[{jugadorObject}],
+		"cuartoNumero":<Integer>,
+		"partido":{partidoObject},
+		"jugadoresLocalesSeleccionados" :[{jugadorObject}],
+		"jugadoresVisitantesSeleccionados" :[{jugadorObject}]
 	}
+}
+```
 ## Eventos
-Las url de eventos:
 
 **evt-url:** /secure/api/evento
 
-### Lanzamiento
+### Agregar evento
 _Url:_ 
-<evt-url>/lanzamiento.json
+<evt-url>/post.json
 
 _Method:_ 
 POST
 
 _RequestBody:_
-
-{"numeroPuntos":2, "idJugadorLanzador":39, "idJugadorAsistencia":0}
+```json
+{
+	"nombreEvento":TipoEventoNombre, 
+	"idJugador":39
+}
+```
 
 _ResponseBody:_
 
 **OK**
+```json
+{
+	"code":"0",
+	"message":"",
+	"content":null,
+	"extras":null
+}
+```
 
-{"code":"0","message":"","content":null,"extras":null}
-
-**Error: Id Jugador Lanzador Desconocido**
-
-{"code":"-10","message":"Id jugador lanzador desconocido","content":null,"extras":null}
-
-**Error: Numero de puntos desconocido**
-
-{"code":"-11","message":"Id jugador lanzador desconocido","content":null,"extras":null}
+**Error: Id Jugador Desconocido**
+```json
+{
+	"code":"-10",
+	"message":"Id jugador lanzador desconocido",
+	"content":null,
+	"extras":null
+}
+```
 
 **Respuesta Error Comun**
 
-**Error: Numero de puntos desconocido**
+**Error: No se ha iniciado el partido**
+```json
+{
+	"code":"-1",
+	"message":"Sin Partido Iniciado",
+	"content":null,
+	"extras":null
+}
+```
 
-{"code":"-1","message":"Sin Partido Inicializado","content":null,"extras":null}
+**Error: No se ha iniciado el cuarto**
+```json
+{
+	"code":"-2",
+	"message":"Sin Cuarto Inicializado",
+	"content":null,
+	"extras":null
+}
+```
 
-{"code":"-2","message":"Sin Cuarto Inicializado","content":null,"extras":null}
+## Objetos JSON:
+### Jugador
+
+```json
+{
+	"id": 10,
+	"nombre": "Julius",
+	"apellido": "Erving",
+	"numero": 89,
+	"club": {
+		"id": 2,
+		"nombre": "Fisherton",
+		"localidad": "Default"
+	},
+	"fechaNacimiento": "2013-03-27",
+	"estado": "HABILITADO"
+}
+```
+### Cuarto
+
+```json
+{
+	"id": 33,
+	"numero": 1,
+	"partido": {
+		"id": 87,
+		"fecha": 1423223389663,
+		"resultadoLocal": null,
+		"resultadoVisitante": null,
+		"clubLocal": {
+			"id": 2,
+			"nombre": "Fisherton",
+			"localidad": "Default"
+		},
+		"clubVisitante": {
+			"id": 1,
+			"nombre": "Libertad",
+			"localidad": "Default"
+		}
+	}
+}
+```
+
+### TipoEventoNombre:
+```json
+{
+	"nombres":[
+		"INGRESA_JUGADOR",
+		"SALIDA_JUGADOR",
+		"LANZAMIENTO_JUGADOR_UN_PUNTO",
+		"LANZAMIENTO_JUGADOR_DOS_PUNTOS",
+		"LANZAMIENTO_JUGADOR_TRES_PUNTOS"
+	]
+}
+```
