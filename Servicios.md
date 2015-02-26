@@ -43,7 +43,8 @@ _RequestBody:_
 ```json
 {
 	"nombreEvento":TipoEventoNombre, 
-	"idJugador":39
+	"idJugador":39,
+	"eventoGenerador":{eventoData}
 }
 ```
 
@@ -54,7 +55,7 @@ _ResponseBody:_
 {
 	"code":"0",
 	"message":"",
-	"content":null,
+	"content":{evento},
 	"extras":null
 }
 ```
@@ -109,6 +110,7 @@ _ResponseBody:_
 	"estado": "HABILITADO"
 }
 ```
+
 ### Cuarto
 
 ```json
@@ -134,6 +136,19 @@ _ResponseBody:_
 }
 ```
 
+### Evento
+
+```json
+{
+	"id": 377,
+	"cuarto": {cuarto},
+	"jugador": {jugador},
+	"tipoEvento": "SALIDA_JUGADOR",
+	"eventoGenerador": {evento},
+	"fechaHora": 1424954186942,
+	"estado": "NO_ELIMINADO"
+}
+```
 ### TipoEventoNombre:
 ```json
 {
