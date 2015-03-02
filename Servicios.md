@@ -70,28 +70,33 @@ _ResponseBody:_
 }
 ```
 
-**Respuesta Error Comun**
+## Cuartos
 
-**Error: No se ha iniciado el partido**
+**evt-url:** /secure/api/cuarto
+
+### Nuevo cuarto
+_Url:_ 
+<evt-url>/nuevo.json
+
+_Method:_ 
+POST
+
+_RequestBody:_
+```json
+{}
+```
+
+_ResponseBody:_
+
+**OK**
 ```json
 {
-	"code":"-1",
-	"message":"Sin Partido Iniciado",
-	"content":null,
+	"code":"0",
+	"message":"",
+	"content":{cuarto},
 	"extras":null
 }
 ```
-
-**Error: No se ha iniciado el cuarto**
-```json
-{
-	"code":"-2",
-	"message":"Sin Cuarto Inicializado",
-	"content":null,
-	"extras":null
-}
-```
-
 ## Objetos JSON:
 ### Jugador
 
@@ -160,5 +165,27 @@ _ResponseBody:_
 		"LANZAMIENTO_JUGADOR_TRES_PUNTOS",
 		"ASISTENCIA_JUGADOR"
 	]
+}
+```
+
+## Respuesta Error Comun
+
+**Error: No se ha iniciado el partido**
+```json
+{
+	"code":"-1",
+	"message":"Sin Partido Iniciado",
+	"content":null,
+	"extras":null
+}
+```
+
+**Error: No se ha iniciado el cuarto**
+```json
+{
+	"code":"-2",
+	"message":"Sin Cuarto Inicializado",
+	"content":null,
+	"extras":null
 }
 ```
