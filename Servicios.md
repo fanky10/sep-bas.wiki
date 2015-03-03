@@ -28,6 +28,32 @@ _ResponseBody:_
 	}
 }
 ```
+
+### Fin Partido
+
+_Url:_
+
+<partido-url>/finalizar.json
+
+_Method:_
+
+POST
+
+_RequestBody:_
+```json
+{
+	"resultadoLocal":100, 
+	"resultadoVisitante":123
+}
+```
+
+_ResponseBody:_
+```json
+{
+	code:0, 
+	content:{partidoObject}
+}
+```
 ## Eventos
 
 **evt-url:** /secure/api/evento
