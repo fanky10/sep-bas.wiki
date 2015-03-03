@@ -98,11 +98,11 @@ _ResponseBody:_
 
 ## Cuartos
 
-**evt-url:** /secure/api/cuarto
+**cuarto-url:** /secure/api/cuarto
 
 ### Nuevo cuarto
 _Url:_ 
-<evt-url>/nuevo.json
+<cuarto-url>/nuevo.json
 
 _Method:_ 
 POST
