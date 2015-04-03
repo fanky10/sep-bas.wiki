@@ -2,11 +2,13 @@
 
 ### Reportes
 
+## Partido
+
 **reporte-url:** /secure/api/reportes
 
 _Url:_
 
-<reporte-url>/resultado.json?partidoId=<partidoId>
+<reporte-url>/resultado.json?partidoId=partidoId
 
 _Method:_
 
@@ -54,6 +56,45 @@ _ResponseBody:_
 		]
 	}
 }
+```
+
+
+## Eventos
+
+**reporte-url:** /secure/api/reportes
+
+_Url:_
+
+<reporte-url>/eventos.json?partidoId=partidoId&cuartoId=cuartoId
+
+_Method:_
+
+GET
+
+_ResponseBody:_
+```json
+[
+	{
+		"jugador":{
+			jugadorObject
+		},
+		"cantidadSimples":2,
+		"cantidadDobles":2,
+		"cantidadTriples":2,
+		"cantidadAsistencias":2,
+		"cantidadFaltas":2
+	},
+	{
+		"jugador":{
+			jugadorObject
+		},
+		"cantidadSimples":2,
+		"cantidadDobles":2,
+		"cantidadTriples":2,
+		"cantidadAsistencias":2,
+		"cantidadFaltas":2
+	}
+]
 ```
 
 ## Partido
