@@ -1,8 +1,8 @@
 # Servicios
 
-### Reportes
+## Reportes
 
-## Partido
+### Partido
 
 **reporte-url:** /secure/api/reportes
 
@@ -59,7 +59,7 @@ _ResponseBody:_
 ```
 
 
-## Eventos
+### Eventos
 
 **reporte-url:** /secure/api/reportes
 
