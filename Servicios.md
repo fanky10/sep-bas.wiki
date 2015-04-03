@@ -1,5 +1,61 @@
 # Servicios
 
+### Reportes
+
+**reporte-url:** /secure/api/reportes
+
+_Url:_
+
+<reporte-url>/resultado.json?partidoId=<partidoId>
+
+_Method:_
+
+GET
+
+_ResponseBody:_
+```json
+{
+	"code":0, 
+	"content":{
+		"partido": {
+	        "id": 87,
+	        "fecha": 1423223389663,
+	        "resultadoLocal": 102,
+	        "resultadoVisitante": 103,
+	        "arbitro": {
+	        	"id":1,
+	        	"nombre": "Nestor",
+	        	"apellido": "Pitana"
+	        },
+	        "clubLocal": {
+	            "id": 2,
+	            "nombre": "Fisherton",
+	            "localidad": "Default"
+	        },
+	        "clubVisitante": {
+	            "id": 1,
+	            "nombre": "Libertad",
+	            "localidad": "Default"
+	        }
+	    },
+		"cuartos": [
+			{
+				"id": 33,
+			    "numero": 1,
+			    "resultadoLocal": 100,
+			    "resultadoVisitante": 100
+			},
+			{				
+			    "id": 34,
+			    "numero": 2,
+			    "resultadoLocal": 2,
+			    "resultadoVisitante": 3				
+			}
+		]
+	}
+}
+```
+
 ## Partido
 
 **partido-url:** /secure/api/partido
