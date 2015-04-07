@@ -8,7 +8,7 @@
 
 _Url:_
 
-<reporte-url>/resultado.json?partidoId=partidoId
+<reporte-url>/partido/{partidoId}
 
 _Method:_
 
@@ -64,8 +64,8 @@ _ResponseBody:_
 **reporte-url:** /secure/api/reportes
 
 _Url:_
-
-<reporte-url>/eventos.json?partidoId=partidoId&cuartoId=cuartoId
+<reporte-url>/jugadores/{partidoId}
+<reporte-url>/jugadores/{partidoId}/{cuartoId}
 
 _Method:_
 
