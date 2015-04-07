@@ -59,7 +59,7 @@ _ResponseBody:_
 ```
 
 
-### Eventos
+### Estadisticas de Jugadores
 
 **reporte-url:** /secure/api/reportes
 
